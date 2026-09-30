@@ -1,0 +1,11 @@
+1.SELECT name as Customers
+from Customers
+where id not in (
+    select customerId
+    from Orders
+);
+
+2.SELECT class
+FROM Courses
+GROUP BY class
+HAVING COUNT(student) >= 5;
